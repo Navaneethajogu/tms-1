@@ -1,0 +1,53 @@
+.main-container{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right,  rgb(88, 88, 236) ,rgb(219, 135, 120));
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mini-container{
+    margin-left: 90px;
+    margin-top: 10px;
+    background: linear-gradient(to right,rgb(122, 243, 92),rgb(161, 228, 219)) ;
+    height: 75vh;
+     width: 350px;
+     border-radius: 20px;
+
+}
+.mini-container h1{
+    text-align: center;
+    color: #ec775a;
+    padding: 10px;
+}
+.form-container{
+    width: 100px;
+     border: 10px;
+     margin: 20px;
+     margin-left: 10px;
+     
+}
+.form-container label{
+    color: rgb(53, 51, 51);
+    font-size: 18px;
+}
+.form-container input{
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
+     height:4vh;
+     width: 250px;
+     margin-left: 10px;
+}
+button{
+margin-left: 100px;
+width: 150px;
+font-size: 20px;
+border-radius: 20px; 
+border: #e4e70f;
+margin-top: 10px;
+color: #e4a649;
+background-color: blue;
+}
